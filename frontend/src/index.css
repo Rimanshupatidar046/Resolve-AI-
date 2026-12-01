@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-display: "Plus Jakarta Sans", "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  --color-ink: #11131B;
+  --color-ink-muted: #525866;
+  --color-canvas: #FFFFFF;
+  --color-surface: #F6F7FA;
+  --color-surface-subtle: #FAFAFC;
+  --color-border-hairline: #E5E7EB;
+  --color-accent: #5252D4;
+  --color-accent-dark: #4341C4;
+  --color-lavender: #E8E8FC;
+  --color-lavender-bar: #A4A4F4;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    background-color: #ffffff;
+    color: #11131b;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    letter-spacing: -0.025em;
+  }
+}
+
+/* Architectural background grid matching the minimalist editorial reference */
+.bg-arch-grid {
+  background-image:
+    linear-gradient(to right, rgba(226, 229, 236, 0.55) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(226, 229, 236, 0.55) 1px, transparent 1px);
+  background-size: 96px 96px;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: fadeSlideUp 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-fade-up-delay-1 {
+  animation: fadeSlideUp 0.45s cubic-bezier(0.22, 1, 0.36, 1) 0.08s both;
+}
+
+.animate-fade-up-delay-2 {
+  animation: fadeSlideUp 0.45s cubic-bezier(0.22, 1, 0.36, 1) 0.16s both;
+}
+
+.animate-fade-up-delay-3 {
+  animation: fadeSlideUp 0.45s cubic-bezier(0.22, 1, 0.36, 1) 0.24s both;
+}
